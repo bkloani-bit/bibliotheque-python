@@ -1,0 +1,23 @@
+[
+    {
+        "titre": "KIL",
+        "auteur": "VOLTER",
+        "annee": 2014,
+        "genre": "sience",
+        "statut": "lu"
+    },
+    {
+        "titre": "Cette fille",
+        "auteur": "KOLANI",
+        "annee": 2023,
+        "genre": "Roman",
+        "statut": "lu"
+    },
+    {
+        "titre": "le pot",
+        "auteur": "VL",
+        "annee": 2019,
+        "genre": "Roman",
+        "statut": "non lu"
+    }
+]
